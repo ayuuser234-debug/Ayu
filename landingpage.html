@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program Keahlian SMKN 1 Banjar</title>
+    <!-- Tambahan Link Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.2em;
+        }
+
+        .subtitle {
+            color: #7f8c8d;
+            margin-bottom: 40px;
+            font-size: 1.1em;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            min-height: 120px;
+            color: #34495e;
+            position: relative;
+            overflow: hidden;
+            border-top: 5px solid transparent;
+        }
+
+        /* Warna Khusus Setiap Jurusan */
+        .card.pplg { border-top-color: #3498db; }
+        .card.akl { border-top-color: #e74c3c; }
+        .card.dkv { border-top-color: #9b59b6; }
+        .card.pm { border-top-color: #f39c12; }
+        .card.bpf { border-top-color: #1abc9c; }
+        .card.mplb { border-top-color: #34495e; }
+        .card.tb { border-top-color: #e67e22; }
+
+        .card i {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            opacity: 0.8;
+        }
+
+        .card .kode {
+            font-size: 1.8em;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+
+        .card .nama {
+            font-size: 0.95em;
+            line-height: 1.4;
+        }
+
+        /* Efek Hover */
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .card.pplg:hover { background: #3498db; color: white; }
+        .card.akl:hover { background: #e74c3c; color: white; }
+        .card.dkv:hover { background: #9b59b6; color: white; }
+        .card.pm:hover { background: #f39c12; color: white; }
+        .card.bpf:hover { background: #1abc9c; color: white; }
+        .card.mplb:hover { background: #34495e; color: white; }
+        .card.tb:hover { background: #e67e22; color: white; }
+
+        .school-name {
+            margin-top: 50px;
+            font-size: 1.3em;
+            color: #7f8c8d;
+            padding: 15px 30px;
+            background: white;
+            border-radius: 50px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        .school-name strong {
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Program Keahlian</h1>
+    <p class="subtitle">Pilih Jurusan Impianmu</p>
+
+    <div class="container">
+        <!-- PPLG -->
+        <div class="card pplg">
+            <i class="fas fa-code"></i>
+            <div class="kode">PPLG</div>
+            <div class="nama">Pengembangan Perangkat Lunak dan Gim</div>
+        </div>
+
+        <!-- AKL -->
+        <div class="card akl">
+            <i class="fas fa-calculator"></i>
+            <div class="kode">AKL</div>
+            <div class="nama">Akuntansi dan Keuangan Lembaga</div>
+        </div>
+
+        <!-- DKV -->
+        <div class="card dkv">
+            <i class="fas fa-paint-brush"></i>
+            <div class="kode">DKV</div>
+            <div class="nama">Desain Komunikasi Visual</div>
+        </div>
+
+        <!-- PM -->
+        <div class="card pm">
+            <i class="fas fa-bullhorn"></i>
+            <div class="kode">PM</div>
+            <div class="nama">Pemasaran</div>
+        </div>
+
+        <!-- BPF -->
+        <div class="card bpf">
+            <i class="fas fa-video"></i>
+            <div class="kode">BCF</div>
+            <div class="nama">Broadcasting dan Perfilman</div>
+        </div>
+
+        <!-- MPLB -->
+        <div class="card mplb">
+            <i class="fas fa-briefcase"></i>
+            <div class="kode">MPLB</div>
+            <div class="nama">Manajemen Perkantoran dan Layanan Bisnis</div>
+        </div>
+
+        <!-- TB -->
+        <div class="card tb">
+            <i class="fas fa-tshirt"></i>
+            <div class="kode">TB</div>
+            <div class="nama">Tata Busana</div>
+        </div>
+    </div>
+
+    <div class="school-name">
+        Sekolah: <strong>SMKN 1 BANJAR</strong>
+    </div>
+
+</body>
+</html>
